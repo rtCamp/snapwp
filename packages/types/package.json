@@ -6,7 +6,7 @@
 	"author": "rtCamp",
 	"type": "module",
 	"engines": {
-		"node": ">=22.0.0",
+		"node": ">=24.0.0",
 		"npm": ">=10.0.0",
 		"yarn": "please-use-npm"
 	},
@@ -37,7 +37,7 @@
 	"devDependencies": {
 		"@types/node": "*",
 		"@types/react": "*",
-		"next": "^16.4.3",
+		"next": "^16.5.0",
 		"resolve-tspaths": "*",
 		"tsc-watch": "*",
 		"typescript": "*"
