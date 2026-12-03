@@ -176,7 +176,7 @@ const getNetworkErrorMessage = (
 		if ( typeof serverError.result === 'string' ) {
 			errorMessage = serverError.result;
 		} else {
-			errorMessage = serverError.result[ 'message' ];
+			errorMessage = serverError.result.message;
 		}
 	} else if ( networkError.name === 'ServerParseError' ) {
 		const serverParseError = networkError as ServerParseError;
