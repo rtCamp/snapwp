@@ -40,7 +40,7 @@
 		"typecheck": "tsc --noEmit"
 	},
 	"dependencies": {
-		"@wordpress/style-engine": "^3.3.0",
+		"@wordpress/style-engine": "^3.4.1",
 		"clsx": "^2.1.1"
 	},
 	"peerDependencies": {
