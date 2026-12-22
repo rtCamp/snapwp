@@ -89,7 +89,7 @@
 		"@changesets/cli": "^2.31.1",
 		"@eslint-community/eslint-plugin-eslint-comments": "^4.8.1",
 		"@playwright/test": "^1.66.1",
-		"@testing-library/jest-dom": "^6.10.0",
+		"@testing-library/jest-dom": "^8.0.0",
 		"@testing-library/react": "^16.3.3",
 		"@types/node": "^24.19.5",
 		"@types/react": "^19.3.4",
