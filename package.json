@@ -85,7 +85,7 @@
 	"devDependencies": {
 		"@babel/preset-env": "^7.29.20",
 		"@babel/preset-react": "^7.29.17",
-		"@changesets/changelog-github": "^1.0.1",
+		"@changesets/changelog-github": "^2.0.0",
 		"@changesets/cli": "^2.31.1",
 		"@eslint-community/eslint-plugin-eslint-comments": "^4.8.1",
 		"@playwright/test": "^1.66.1",
